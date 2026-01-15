@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "rickychanca-8ad50"
+  },
+  "targets": {
+    "rickychanca-8ad50": {
+      "hosting": {
+        "rickychanca": [
+          "rickychanca-8ad50"
+        ]
+      }
+    }
+  }
+}

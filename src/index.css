@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    color-scheme: light; /* Force light mode */
+  }
+
+  body {
+    font-family: 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    background-color: white; /* Ensure white background */
+    color: black; /* Ensure black text */
+  }
+
+  * {
+    color-scheme: light; /* Force all elements to use light color scheme */
+  }
+}
+
+@layer utilities {
+  .font-inter {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+
+  .font-orbitron {
+    font-family: 'Orbitron', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+  .font-oxanium {
+    font-family: 'Oxanium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+
+  .animate-rainbow {
+    animation: rainbow-arc 0.5s ease-in-out infinite alternate;
+  }
+
+  @keyframes rainbow-arc {
+    0% {
+      transform: translate(0, 0);
+    }
+    100% {
+      transform: translate(50px, 0);
+    }
+  }
+}
